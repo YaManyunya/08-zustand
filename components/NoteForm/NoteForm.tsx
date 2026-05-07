@@ -72,7 +72,7 @@ export default function NoteForm() {
           id="tag"
           name="tag"
           className={css.select}
-          value={draft.content}
+          value={draft.tag}
           onChange={handleChange}
         >
           <option value="Todo">Todo</option>
